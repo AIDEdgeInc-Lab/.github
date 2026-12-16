@@ -12,10 +12,40 @@
 | Product | What it is | Access |
 |---|---|---|
 | [**Velorona for QGIS**](https://plugins.qgis.org/plugins/velorona/) | Desktop plugin: path clearance, rain-fade exposure and satellite geometry inside QGIS, with every input labelled. Source and install guide: [velorona-qgis-plugin](https://github.com/AIDEdgeInc-Lab/velorona-qgis-plugin) | Free, open source |
-| [**Velorona Map**](https://map.velorona.ai/?utm_source=github&utm_medium=referral&utm_content=org_readme) | Microwave link analysis in the browser: terrain, rain along the path and labelled evidence. Pro adds saved history, comparison and PDF reports | Free account; Pro subscription |
-| [**Velorona.ai**](https://velorona.ai/?utm_source=github&utm_medium=referral&utm_content=org_readme) | Degradation Intelligence for operators, evaluated in a read-only pilot on approved historical telemetry | Enterprise pilot |
+| [**Velorona Map**](https://map.velorona.ai/) | Microwave link analysis in the browser: terrain, rain along the path and labelled evidence. Pro adds saved history, comparison and PDF reports | Free account; Pro subscription |
+| [**Velorona.ai**](https://velorona.ai/) | Degradation Intelligence for operators, evaluated in a read-only pilot on approved historical telemetry | Enterprise pilot |
 | [**AEI SDK**](https://aidedgeinc.com/tools/) | Open Python libraries for link engineering, used by Velorona Map and Velorona for QGIS | Free, Apache-2.0 |
 | [**AID Edge Research Lab**](https://researchlab.aidedgeinc.com/) | Published methods, simulation studies and corrections | Open |
+
+---
+
+## ✦ Mission
+
+Velorona helps telecom and critical-infrastructure operators detect early network degradation before customer impact, SLA exposure, or escalation.
+
+---
+
+## ✦ Current Focus
+
+Velorona's active validation focus is **microwave link degradation**, using controlled testbed data to observe how link behavior changes under baseline and degraded conditions.
+
+- **Microwave** — current validation focus
+- **Wireless** — near-term operational relevance
+- **Transport** — backhaul and packet-path degradation patterns
+- **Satellite / NTN** — future scope
+- **Edge Deployment** — designed for read-only sidecar and shadow-mode operation
+
+---
+
+## ✦ Deployment Principles (Velorona.ai)
+
+- Read-only
+- Out-of-band
+- No control-plane changes
+- No DPI
+- No PII
+- Shadow-mode first
+- Operator decision support
 
 ---
 
@@ -49,6 +79,23 @@ Versions and install notes: [aidedgeinc.com/tools](https://aidedgeinc.com/tools/
 ## ✦ Research
 
 - [The Pre-Escalation Window](https://github.com/AIDEdgeInc-Lab/pre-escalation-window-paper): simulation study, method and corrections ([site](https://researchlab.aidedgeinc.com/))
+
+---
+
+## ✦ Public resources
+
+<p align="center"><i>Public resources provide high-level product, domain, and validation context without exposing private implementation, field data, partner material, or internal notebooks.</i></p>
+
+<p align="center">
+  <a href="https://github.com/AIDEdgeInc-Lab/velorona-overview"><img src="https://img.shields.io/badge/-Velorona%20Overview-B3D9F2?style=flat-square" alt="Velorona Overview"></a>
+  <a href="https://github.com/AIDEdgeInc-Lab/velorona-overview/tree/main/domains/microwave.md"><img src="https://img.shields.io/badge/-Microwave%20Overview-C8F2E0?style=flat-square" alt="Microwave Overview"></a>
+  <a href="https://github.com/AIDEdgeInc-Lab/velorona-overview/tree/main/domains/wireless.md"><img src="https://img.shields.io/badge/-Wireless%20Overview-F7CFE3?style=flat-square" alt="Wireless Overview"></a>
+  <a href="https://github.com/AIDEdgeInc-Lab/velorona-overview/tree/main/domains/transport.md"><img src="https://img.shields.io/badge/-Transport%20Overview-F2E0B3?style=flat-square" alt="Transport Overview"></a>
+  <a href="https://github.com/AIDEdgeInc-Lab/velorona-overview/tree/main/domains/satellite-ntn.md"><img src="https://img.shields.io/badge/-Satellite%20%2F%20NTN%20Overview-DED6F2?style=flat-square" alt="Satellite / NTN Overview"></a>
+  <a href="https://github.com/AIDEdgeInc-Lab/velorona-overview/tree/main/docs/technical-notes.md"><img src="https://img.shields.io/badge/-Technical%20Notes-E0E0E0?style=flat-square" alt="Technical Notes"></a>
+</p>
+
+Sensitive repositories remain private by default to protect testbed data, implementation details, and future partner material.
 
 ---
 
